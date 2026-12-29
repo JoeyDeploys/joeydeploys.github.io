@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600"><defs><clipPath id="c"><path d="M0 0h600v560H0z"/></clipPath></defs>
+<rect x="110" y="130" width="380" height="440" rx="18" fill="#0d1536" transform="rotate(7 300 350)"/>
+<g clip-path="url(#c)">
+<path d="M92 600c0-150 28-206 118-232l58-18h64l58 18c90 26 118 82 118 232z" fill="#f7f1e1"/>
+<path d="M172 600c4-60 2-96-6-128M428 600c-4-60-2-96 6-128" fill="none" stroke="#d9cfb4" stroke-width="3"/>
+<path d="M262 366h76v234h-76z" fill="#efe6cd"/><g fill="none" stroke="#c6b88f" stroke-width="2"><path d="M300 400l9 11-9 11-9-11z"/><path d="M279 411l6 8-6 8-6-8zM321 411l6 8-6 8-6-8z"/><path d="M300 430l9 11-9 11-9-11z"/><path d="M279 441l6 8-6 8-6-8zM321 441l6 8-6 8-6-8z"/><path d="M300 460l9 11-9 11-9-11z"/><path d="M279 471l6 8-6 8-6-8zM321 471l6 8-6 8-6-8z"/><path d="M300 490l9 11-9 11-9-11z"/><path d="M279 501l6 8-6 8-6-8zM321 501l6 8-6 8-6-8z"/><path d="M300 520l9 11-9 11-9-11z"/><path d="M279 531l6 8-6 8-6-8zM321 531l6 8-6 8-6-8z"/><path d="M300 550l9 11-9 11-9-11z"/><path d="M279 561l6 8-6 8-6-8zM321 561l6 8-6 8-6-8z"/></g>
+<path d="M262 290h76v62c-10 26-24 38-38 42-14-4-28-16-38-42z" fill="#a8693f"/>
+<path d="M262 338l-14 20 30 42 22-10-26-26zM338 338l14 20-30 42-22-10 26-26z" fill="#fffaf0" stroke="#d9cfb4" stroke-width="2"/>
+<ellipse cx="216" cy="222" rx="14" ry="22" fill="#b97849"/><ellipse cx="384" cy="222" rx="14" ry="22" fill="#b97849"/>
+<path d="M218 180c0-60 34-90 82-90s82 30 82 90v40c0 60-42 104-82 104s-82-44-82-104z" fill="#c98a58"/>
+<path d="M210 206c-14-84 26-138 94-138 66 0 100 50 86 138-10-12-14-34-18-54-40 6-90 0-118-22-10 26-34 40-44 76z" fill="#17131a"/>
+<g fill="none" stroke="#17131a" stroke-width="6" stroke-linecap="round"><path d="M244 188q16-9 32 0M324 188q16-9 32 0"/></g>
+<circle cx="260" cy="210" r="6" fill="#17131a"/><circle cx="340" cy="210" r="6" fill="#17131a"/>
+<path d="M300 216c-2 16-10 24-6 30 4 4 10 4 14 1" fill="none" stroke="#a0633a" stroke-width="4" stroke-linecap="round"/>
+<path d="M268 270q32 28 64 0-32 8-64 0z" fill="#fff" stroke="#8d4f35" stroke-width="3" stroke-linejoin="round"/>
+</g></svg>
