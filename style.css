@@ -129,7 +129,8 @@ dt { color: var(--soft); }
 
 /* Contact */
 .contact { display: grid; grid-template-columns: 1fr auto 1fr; align-items: end; gap: 1rem; padding: clamp(3.5rem, 7vw, 6rem) var(--pad); text-align: center; }
-.contact h2 { max-width: 9em; }
+.contact h2 { max-width: 9em; margin-inline: auto; }
+.mail { font-size: clamp(1.25rem, 2.4vw, 1.75rem); margin-top: 1rem; }
 .contact .seal { margin: 1.75rem auto 0; }
 .contact .scribble { width: 100%; max-width: 280px; overflow: visible; }
 .contact .r { justify-self: end; transform: scaleX(-1); }
