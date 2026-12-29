@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Joey | Portfolio</title>
+  <meta name="description" content="Joey's portfolio: selected projects, experience and contact details.">
+  <meta name="theme-color" content="#0c1738">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HOW TO EDIT: anything in [square brackets] is sample text.
+       Replace the whole <span class="todo">[...]</span> with your own words. -->
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="wrap top">
+    <a class="name" href="#main">Joey</a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- INTRO -->
+    <section class="wrap hero">
+      <div>
+        <h1><span lang="fil">Kumusta</span>, I’m Joey.</h1>
+        <p class="lead"><span class="todo">[Your job title]</span> with 6+ years of experience. <span class="todo">[What you do and who you do it for.]</span></p>
+        <a class="button" href="#work">See my work</a>
+      </div>
+      <svg class="sun" viewBox="0 0 400 400" aria-hidden="true">
+        <g transform="rotate(0 200 200)"><path d="M193 108L200 14l7 94z"/><path d="M176 110L172 44l14 65z"/><path d="M224 110l4-66-14 65z"/></g><g transform="rotate(45 200 200)"><path d="M193 108L200 14l7 94z"/><path d="M176 110L172 44l14 65z"/><path d="M224 110l4-66-14 65z"/></g><g transform="rotate(90 200 200)"><path d="M193 108L200 14l7 94z"/><path d="M176 110L172 44l14 65z"/><path d="M224 110l4-66-14 65z"/></g><g transform="rotate(135 200 200)"><path d="M193 108L200 14l7 94z"/><path d="M176 110L172 44l14 65z"/><path d="M224 110l4-66-14 65z"/></g><g transform="rotate(180 200 200)"><path d="M193 108L200 14l7 94z"/><path d="M176 110L172 44l14 65z"/><path d="M224 110l4-66-14 65z"/></g><g transform="rotate(225 200 200)"><path d="M193 108L200 14l7 94z"/><path d="M176 110L172 44l14 65z"/><path d="M224 110l4-66-14 65z"/></g><g transform="rotate(270 200 200)"><path d="M193 108L200 14l7 94z"/><path d="M176 110L172 44l14 65z"/><path d="M224 110l4-66-14 65z"/></g><g transform="rotate(315 200 200)"><path d="M193 108L200 14l7 94z"/><path d="M176 110L172 44l14 65z"/><path d="M224 110l4-66-14 65z"/></g>
+        <circle cx="200" cy="200" r="76"/>
+      </svg>
+    </section>
+
+    <div class="weave" aria-hidden="true"></div>
+
+    <!-- PROJECTS: copy one <article> block to add another project.
+         To add a picture, put it in an "images" folder and replace the
+         <div class="shot">...</div> with:
+         <img class="shot" src="images/my-project.png" alt="What the picture shows"> -->
+    <section class="wrap" id="work">
+      <h2>Work</h2>
+
+      <article class="project">
+        <div class="shot">Project picture</div>
+        <div>
+          <h3><span class="todo">[First project name]</span></h3>
+          <p><span class="todo">[What it is, the problem it solves, and what you did on it. Two or three sentences.]</span></p>
+          <p class="made"><span class="todo">[Tools you used]</span></p>
+          <!-- <a href="https://example.com">Visit the project</a> -->
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="shot">Project picture</div>
+        <div>
+          <h3><span class="todo">[Second project name]</span></h3>
+          <p><span class="todo">[What it is, the problem it solves, and what you did on it.]</span></p>
+          <p class="made"><span class="todo">[Tools you used]</span></p>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="shot">Project picture</div>
+        <div>
+          <h3><span class="todo">[Third project name]</span></h3>
+          <p><span class="todo">[What it is, the problem it solves, and what you did on it.]</span></p>
+          <p class="made"><span class="todo">[Tools you used]</span></p>
+        </div>
+      </article>
+    </section>
+
+    <!-- EXPERIENCE: newest job first. Copy one <li> block to add a job. -->
+    <section class="wrap split" id="experience">
+      <h2>Experience</h2>
+      <ol class="jobs">
+        <li>
+          <p class="years"><span class="todo">[Start year to now]</span></p>
+          <div>
+            <h3><span class="todo">[Current job title]</span></h3>
+            <p><span class="todo">[Company, and the results you were responsible for.]</span></p>
+          </div>
+        </li>
+        <li>
+          <p class="years"><span class="todo">[Start to end year]</span></p>
+          <div>
+            <h3><span class="todo">[Previous job title]</span></h3>
+            <p><span class="todo">[Company, and the results you were responsible for.]</span></p>
+          </div>
+        </li>
+        <li>
+          <p class="years"><span class="todo">[Start to end year]</span></p>
+          <div>
+            <h3><span class="todo">[Earlier job title]</span></h3>
+            <p><span class="todo">[Company, and the results you were responsible for.]</span></p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="wrap split about" id="about">
+      <h2>About</h2>
+      <div>
+        <p>I have 6+ years of experience in <span class="todo">[your field]</span>. <span class="todo">[Where you’re based, how you got started, and what you’re working on now.]</span></p>
+        <p><span class="todo">[What you enjoy most, and the kind of work you’d like next.]</span></p>
+        <h3>Skills</h3>
+        <ul>
+          <li><span class="todo">[Skill one]</span></li>
+          <li><span class="todo">[Skill two]</span></li>
+          <li><span class="todo">[Skill three]</span></li>
+          <li><span class="todo">[Skill four]</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- CONTACT. For email use: <a href="mailto:you@example.com">you@example.com</a> -->
+  <div class="weave" aria-hidden="true"></div>
+  <footer id="contact">
+    <div class="wrap">
+      <h2>Get in touch</h2>
+      <ul>
+        <li><a href="https://github.com/JoeyDeploys">GitHub: JoeyDeploys</a></li>
+        <li><span class="todo">[Your email]</span></li>
+        <li><span class="todo">[Your LinkedIn or other profile]</span></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
