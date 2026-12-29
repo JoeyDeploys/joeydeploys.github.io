@@ -2,9 +2,9 @@
 
 A plain HTML and CSS site for GitHub Pages. There is nothing to install or build.
 
-- `index.html`: all the text. Replace everything in `[square brackets]`.
+- `index.html`: all the text.
 - `style.css`: the look. The colors are at the top.
 
-- `images/`: sample pictures. Swap in your own photo and project screenshots.
+- `images/`: illustrations. Swap in real project screenshots when you have them.
 
 The font is Outfit; its license is in `fonts/LICENSE.txt`.
